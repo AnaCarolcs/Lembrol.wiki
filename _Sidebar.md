@@ -2,21 +2,23 @@
 
 ## Release 01
 
-###Planejamento
+### Planejamento
 
 * [Planejamento da Release]()
 
-###Sprints
+### Sprints
 
-####Sprint 0
+#### Sprint 0
+
 *[Planejamento]()
 *[Resultados]()
 
-####Sprint 1
+#### Sprint 1
+
 *[Planejamento]()
 *[Resultados]()
 
-####Sprint 2
+#### Sprint 2
 *[Planejamento]()
 *[Resultados]()
 
