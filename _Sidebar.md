@@ -35,7 +35,7 @@
 
 #### Fechamento da Release
 
-* [Resultado]()
+* [Resultado](https://github.com/AnaCarolcs/Lembrol/wiki/Resultado)
 
 ## Artefatos de Desenvolvimento
 
