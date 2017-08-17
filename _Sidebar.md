@@ -2,6 +2,9 @@
 
 ## Release 01
 
+### Home
+* [Home](https://github.com/AnaCarolcs/Lembrol/wiki)
+
 ### Planejamento
 
 * [Planejamento da Release](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento)
