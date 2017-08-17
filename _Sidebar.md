@@ -39,6 +39,6 @@
 
 ## Artefatos de Desenvolvimento
 
-* [Documento de visão]()
+* [Documento de visão](https://github.com/AnaCarolcs/Lembrol/wiki/Documento-de-vis%C3%A3o)
 
 * [Folha de estilo Java Android](https://github.com/AnaCarolcs/Lembrol/wiki/Folha-de-Estilo-Java-Android)
