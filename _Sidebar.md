@@ -25,7 +25,7 @@
 
 * [Planejamento]()
 
-* [Resultados]()
+* [Resultados](https://github.com/AnaCarolcs/Lembrol/wiki/Resultado-Sprint-2)
 
 #### Sprint 3
 
