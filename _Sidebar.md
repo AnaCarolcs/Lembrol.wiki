@@ -12,8 +12,6 @@
 
 * [Planejamento]()
 
-* [Resultados]()
-
 #### Sprint 1
 
 * [Planejamento]()
