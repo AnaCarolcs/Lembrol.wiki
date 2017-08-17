@@ -233,7 +233,7 @@
 A aplicação Trezentos oferece as seguintes funcionalidades:
 
 * Criar usuário;
-* Criar logar no usuário criado;
+* Logar no usuário criado;
 * Criar Listas de Tarefas;
 * Adicionar Tarefas nas Listas;
 * Gerenciar as atividades em finalizadas ou não;
