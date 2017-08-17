@@ -41,4 +41,4 @@
 
 * [Documento de visão]()
 
-* [Folha de estilo Java Android]()
+* [Folha de estilo Java Android](https://github.com/AnaCarolcs/Lembrol/wiki/Folha-de-Estilo-Java-Android)
