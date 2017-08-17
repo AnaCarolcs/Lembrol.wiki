@@ -50,11 +50,11 @@
 
 - :white_check_mark: Criar campo para inserção de email e senha.
 
-- [ ] Validar no banco o usuário cadastrado.
+- :white_check_mark: Validar no banco o usuário cadastrado.
 
 #### Critérios de Aceitação
 
-- [ ] O usuário deve ser capaz de logar.
+- :white_check_mark: O usuário deve ser capaz de logar.
 
 **Responsáveis:** Ana Carolina Carvalho.
 
