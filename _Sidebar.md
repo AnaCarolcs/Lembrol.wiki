@@ -23,7 +23,7 @@
 
 #### Sprint 2
 
-* [Planejamento]()
+* [Planejamento](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento-Sprint-2)
 
 * [Resultados](https://github.com/AnaCarolcs/Lembrol/wiki/Resultado-Sprint-2)
 
