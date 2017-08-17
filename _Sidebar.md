@@ -17,7 +17,7 @@
 
 #### Sprint 1
 
-* [Planejamento]()
+* [Planejamento](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento-Sprint-1)
 
 * [Resultados]()
 
