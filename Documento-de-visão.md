@@ -140,9 +140,9 @@
 
 # 3. Descrições dos Envolvidos e dos Usuários
 
-<p align="justify"> &emsp;&emsp;Os principais Envolvidos neste projeto serão por parte da equipe de desenvolvimento, programadores, gestores, monitores e clientes, sendo que esses não necessariamente irão ser usuários do aplicativo.</p>
+<p align="justify"> &emsp;&emsp;Os principais Envolvidos neste projeto serão por parte da equipe de desenvolvimento, programador e clientes, sendo que esses não necessariamente irão ser usuários do aplicativo.</p>
 
-<p align="justify"> &emsp;&emsp;Já os usuários que irão interagir não possui uma característica específica, qualquer pessoa pode usar.</p>
+<p align="justify"> &emsp;&emsp;Já os usuários que irão interagir não possuem uma característica específica, qualquer pessoa pode usar.</p>
 
 ## 3.1 Resumo dos Envolvidos
 
