@@ -1,15 +1,15 @@
 # Lembrol
 
-## Release 01
+# Release 01
 
-### Home
+## Home
 * [Home](https://github.com/AnaCarolcs/Lembrol/wiki)
 
-### Planejamento
+## Planejamento
 
 * [Planejamento da Release](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento)
 
-### Sprints
+## Sprints
 
 #### Sprint 0
 
