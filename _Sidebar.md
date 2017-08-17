@@ -4,7 +4,7 @@
 
 ### Planejamento
 
-* [Planejamento da Release]()
+* [Planejamento da Release](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento)
 
 ### Sprints
 
