@@ -10,20 +10,20 @@
 
 #### Sprint 0
 
-*[Planejamento]()
+* [Planejamento]()
 
-*[Resultados]()
+* [Resultados]()
 
 #### Sprint 1
 
-*[Planejamento]()
+* [Planejamento]()
 
-*[Resultados]()
+* [Resultados]()
 
 #### Sprint 2
 
-*[Planejamento]()
+* [Planejamento]()
 
-*[Resultados]()
+* [Resultados]()
 
 * :white_check_mark: [Home](https://github.com/AnaCarolcs/Lembrol)
