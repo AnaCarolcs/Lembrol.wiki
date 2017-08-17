@@ -20,37 +20,25 @@
 
 [2. Posicionamento](#2-posicionamento)
 
- >[2.1 Oportunidade de Negócios](#21-oportunidade-de-negócios)
+ >[2.1 Descrição do problema](#21-descrição-do-problema)
 
- >[2.2 Descrição do problema](#22-descrição-do-problema)
-
- >[2.3 Sentença de Posição do Produto](#23-sentença-de-posição-do-produto)
+ >[2.2 Sentença de Posição do Produto](#22-sentença-de-posição-do-produto)
 
 [3. Partes Envolvidas](#3-partes-envolvidas)
 
  >[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
 
- >[3.2	Resumo dos Envolvidos](#32-resumo-dos-envolvidos)
+ >[3.2	Resumo dos Usuários](#32-resumo-dos-usuários)
 
- >[3.3	Resumo dos Usuários](#33-resumo-dos-usuários)
+ >[3.3 Ambiente do Usuário](#33-ambiente-do-usuário)
 
- >[3.4 Ambiente do Usuário](#34-ambiente-do-usuário)
+>[3.4 Perfis dos envolvidos](#34-perfis-dos-envolvidos)
 
->[3.5 Perfis dos envolvidos](#35-perfis-dos-envolvidos)
-
- >[3.6 Perfis dos Usuários](#36-perfis-dos-usuários)
-
- >[3.7	Principais Necessidades dos Usuários ou dos Envolvidos](#37-principais-necessidades-dos-usuários-ou-dos-envolvidos)
-
- >[3.8	Alternativas e Concorrência](#38-alternativas-e-concorrência)
+ >[3.5	Principais Necessidades dos Usuários ou dos Envolvidos](#35-principais-necessidades-dos-usuários-ou-dos-envolvidos)
 
 [4. Descrição da Solução](#4-descrição-da-solução)
 
   >[4.1	Perspectiva do Produto](#41-perspectiva-do-produto)
-
- >[4.2	Resumo dos Recursos](#42-resumo-dos-recursos)
-
-  >[4.3	Suposições e Dependências](#43-suposições-e-dependências)
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
@@ -68,9 +56,7 @@
 
  >[8.4 Requisitos de Portabilidade](#84-requisitos-de-portabilidade)
 
- >[8.5 Requisitos de Confiança](#85-requisitos-de-confiança)
-
- >[8.6 Requisitos de Privacidade](#85-requisitos-de-privacidade)
+ >[8.5 Requisitos de Privacidade](#85-requisitos-de-privacidade)
 
 
 ***
@@ -91,6 +77,10 @@
 <p align="justify"> &emsp;&emsp;Sendo assim, esta aplicação dá suporte para o usuário não perder nenhuma tarefa.
  O mesmo pode criar Listas de tarefas e, para cada lista, é possível criar itens referentes a atividades ligadas àquela tarefa. Podendo, inclusive, marcar a tarefa como finalizada ou não. Com isso, elas aparecem separadas por essa marcação. </p>
 
+## 1.3 Definições, Acrônimos e Abreviações
+
+* MVC - <i>Model View Controller</i>
+
 ## 1.4 Referências
 ><i>IBM Knowledge Center</i> - <b>Documento de Visão:</b> A estrutura de tópicos do documento de visão. Disponível em: <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm" target="_blank">https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm</a>. Acesso em: .17 mar. 2017;
 
@@ -101,7 +91,7 @@
 
 # 2. Posicionamento
 
-## 2.2 Descrição do Problema
+## 2.1 Descrição do Problema
 
 <table class="tg">
   <tr>
@@ -122,7 +112,7 @@
   </tr>
 </table>
 
-## 2.3 Sentença de Posição do Produto
+## 2.2 Sentença de Posição do Produto
 
 <table class="tg">
   <tr>
@@ -161,18 +151,20 @@
 | Equipe de Desenvolvimento de <i>Software</i> 	| Ana Carolina Carvalho 	| Desenvolvimento do <i>Software</i> descrito no documento. 	|
 | Cliente 	| Jera 	| Esclarecer as aplicações do <i>software</i>.  	|
 
-## 3.3 Resumo dos Usuários
+## 3.2 Resumo dos Usuários
 
 | 	Nome	|                            	Descrição                           	|                                                 	Responsabilidades                                                	|
 |:-----------:|:----------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------:|
 |	Qualquer pessoa   | Aqueles que desejam organizar suas tarefas | Fazer cadastro, acessar e criar listas.   	|
 
 
-## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
+## 3.3 Principais Necessidades dos Usuários e dos Envolvidos
 
 <p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android 4.0.3</i> ou superior enquanto necessitarem das informações contidas no <i>software</i>.</p>
 
-### 3.5.2 Equipe de Desenvolvimento e Gestão
+### 3.4 Perfis dos envolvidos
+
+### 3.4.1 Equipe de Desenvolvimento e Gestão
 
 <table class="tg">
   <tr>
@@ -201,7 +193,7 @@
   </tr>
 </table>
 
-### 3.5.3. Cliente 
+### 3.4.2 Cliente 
 
 <table class="tg">
   <tr>
@@ -223,7 +215,7 @@
 </table>                                                                   	
  	
 
-## 3.7 Principais Necessidades dos Usuários ou dos Envolvidos
+## 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade                                  	| Prioridade 	| Preocupação                                                                                                              	| Solução Proposta                                                                                    	| Solução Atual                          	|
 |----------------------------------------------	|------------	|--------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------	|----------------------------------------	|
@@ -282,7 +274,7 @@ A aplicação Trezentos oferece as seguintes funcionalidades:
 
 <p align="justify"> &emsp;&emsp;O sistema será, exclusivamente, para celulares com a plataforma <i>Android API 15</i> ou superiores, sendo disponibilizado na loja online <i>Google Play</i>.</p>
 
-## 8.6  Requisitos de Privacidade
+## 8.5  Requisitos de Privacidade
 
 <p align="justify"> &emsp;&emsp;Informações pessoais não serão disponibilizadas para acesso público.</p>
 
