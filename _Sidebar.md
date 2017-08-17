@@ -29,6 +29,6 @@
 
 #### Sprint 3
 
-* [Planejamento]()
+* [Planejamento](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento-Sprint-3)
 
 * [Resultados](https://github.com/AnaCarolcs/Lembrol/wiki/Resultado-Sprint-3)
