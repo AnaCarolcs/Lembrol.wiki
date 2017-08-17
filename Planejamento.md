@@ -10,8 +10,8 @@ O primeiro dia foi dedicado ao Planejamento da release.
 
 Tomando por base o escopo do projeto, foi definido um product backlog contendo histórias de usuários(US) e histórias técnicas(TS).
 
-|   ID   |                US                          |
---------:|:------------------------------------------:|:------------------:|
+|   ID   |                US                                                        |
+--------:|:------------------------------------------------------------------------:|
 |  US01  | Eu como usuário desejo criar um login |
 |  US02  | Eu como usuário desejo logar |
 |  US03  | Eu como usuário desejo criar uma lista |
