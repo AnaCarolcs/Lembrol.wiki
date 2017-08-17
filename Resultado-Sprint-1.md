@@ -32,13 +32,13 @@
 
 #### _**Tasks**_
 
-- [ ] Criar campo para inserção de nome, email e senha.
+- :white_check_mark: Criar campo para inserção de nome, email e senha.
 
-- [ ] Salvar no banco o usuário cadastrado.
+- :white_check_mark: Salvar no banco o usuário cadastrado.
 
 #### Critérios de Aceitação
 
-- [ ] O usuário deve ser capaz de se criar cadastro.
+- :white_check_mark: O usuário deve ser capaz de se criar cadastro.
 
 **Responsáveis:** Ana Carolina Carvalho.
 
