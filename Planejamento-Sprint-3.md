@@ -44,7 +44,7 @@
 
 --------
 
-**US06** - Eu como usuário desejo logar
+**US06** - Eu como usuário desejo ver os itens não-concluídos no início da lista
 
 #### _**Tasks**_
 
