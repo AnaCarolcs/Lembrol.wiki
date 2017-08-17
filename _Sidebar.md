@@ -1,3 +1,3 @@
 # Lembrol
 
-[Home] (https://github.com/AnaCarolcs/Lembrol/)
+* [Home] (https://github.com/AnaCarolcs/Lembrol/)
