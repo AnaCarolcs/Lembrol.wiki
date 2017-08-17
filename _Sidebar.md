@@ -10,7 +10,7 @@
 
 #### Sprint 0
 
-* [Planejamento]()
+* [Planejamento](https://github.com/AnaCarolcs/Lembrol/wiki/Planejamento-Sprint-0)
 
 #### Sprint 1
 
