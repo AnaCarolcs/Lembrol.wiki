@@ -2,7 +2,7 @@
 
 **Data de Início**: 10/08/2017
 
-**Data de Término**: 11/08/2017
+**Data de Término**: 10/08/2017
 
 **Duração**: um dia
 
