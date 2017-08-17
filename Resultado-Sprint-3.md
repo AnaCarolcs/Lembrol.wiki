@@ -48,11 +48,11 @@
 
 #### _**Tasks**_
 
-- :X: Colocar em ordem os itens realizados no final da lista, priorizar os itens não-concluídos
+- :x: Colocar em ordem os itens realizados no final da lista, priorizar os itens não-concluídos
 
 #### Critérios de Aceitação
 
-- :X: O usuário deve ser capaz de ver com prioridade os itens não-concluídos.
+- :x: O usuário deve ser capaz de ver com prioridade os itens não-concluídos.
 
 **Responsáveis:** Ana Carolina Carvalho.
 
