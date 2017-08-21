@@ -38,7 +38,7 @@
 
 #### Critérios de Aceitação
 
-- [ ] O usuário deve ser capaz de se criar cadastro.
+- [ ] O usuário deve ser capaz de criar cadastro.
 
 **Responsáveis:** Ana Carolina Carvalho.
 
